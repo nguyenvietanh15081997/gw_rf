@@ -1,0 +1,3 @@
+[submodule "main/hc"]
+	path = main/hc
+	url = https://github.com/R-ng-Dong/smh_HC.git

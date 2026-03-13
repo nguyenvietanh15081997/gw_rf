@@ -1,0 +1,30 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.3.4
+  joltwallet/littlefs:
+    component_hash: 8e12955f47e27e6070b76715a96d6c75fc2b44f069e8c33679332d9bdd3120c4
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.20.1
+  nopnop2002/sqlite3:
+    component_hash: 3ce2276b96e89abb22d046e73a7b4e48d186453d1323b4e7f533b76f5f7ecb2c
+    dependencies: []
+    source:
+      git: https://github.com/nopnop2002/esp32-idf-sqlite3.git
+      path: components/esp32-idf-sqlite3/
+      type: git
+    version: d46d82316242b52873dff8d7f7dbebee208248ef
+direct_dependencies:
+- idf
+- joltwallet/littlefs
+- nopnop2002/sqlite3
+manifest_hash: 981948f77d40b96bd4932dede24dc8c40d86cc871381c81ad5b93cd27629f792
+target: esp32
+version: 2.0.0

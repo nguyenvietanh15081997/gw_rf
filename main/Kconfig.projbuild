@@ -1,0 +1,15 @@
+menu "Minihub Configuration"
+
+	  config ENABLE_LITTLEFS
+        bool "Enable use Little FS"
+        default y
+        help
+            Enable use Little FS
+
+    config ENABLE_ZIGBEE
+        bool "Enable ENABLE_ZIGBEE"
+        default n
+        help
+            Can connect to ZIGBEE devices
+
+endmenu
